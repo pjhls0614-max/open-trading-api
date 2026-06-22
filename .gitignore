@@ -175,4 +175,6 @@ backtester/examples/output/*.py
 # ===== Claude settings =====
 settings.local.json
 
-.serena/
+.serena/token_cache.json
+trader.log
+__pycache__/
